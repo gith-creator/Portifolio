@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us </title>
+
+</head>
+<style>
+    form {
+        font-style: italic;
+        background-color: #093c0b;
+        display: flex;
+        flex-direction: column;
+        width: 200px;
+        margin: auto;
+        border: 5px solid #0f0f0f;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    div {
+        margin-bottom: 20px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+        width: 100%;
+        padding: 8px;
+        box-sizing: border-box;
+    }
+
+    input[type="submit"] {
+        width: 100px;
+        padding: 10px;
+        background-color: #ec6d06;
+        color: rgb(8, 8, 8);
+        border: centre;
+        cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #0c0c0c;
+    }
+</style>
+
+<body>
+
+    <h1>Contact us </h1>
+    <form action="" method="post">
+        <div>
+            <p>First Name* </p>
+            <input type="text" id="First name" name="First name" required>
+        </div>
+        <div>
+            <p>Last Name* </p>
+            <input type="text" id="Last name" name="Last name" required>
+        </div>
+        <div>
+            <p>Email Address* </p>
+            <input type="email" id="Email" name="Email" placeholder="email" required>
+        </div>
+        <div>
+            <p>Query Type* </p>
+            <input type="checkbox" name="subscribe" id="subscribe">
+            <label for="subscribe">General enquiry </label>
+            <p></p>
+            <input type="checkbox" name="subscribe" id="subscribe2">
+            <label for="subscribe2">Support request </label>
+        </div>
+        <div>
+            <p>Your Message* </p>
+            <textarea id="message" name="message" rows="4" cols="50" required></textarea>
+        </div>
+        <div>
+            <input type="checkbox" name="subscribe" id="subscribe3">
+            <label for="subscribe3">I consent to being contacted by the team</label>
+        </div>
+        <input type="Submit" value="Submit">
+    </form>
+</body>
+
+</html>
